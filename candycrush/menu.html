@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candy Crush - Menu</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for 'Inter' font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        };
+    </script>
+    <!-- Import 'Inter' font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-green-100 text-pink-900">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Cafe Name -->
+            <a href="index.html" class="text-2xl font-bold text-pink-600">
+                <img src="candy crush crepe logo.pdf">
+            </a>
+            
+            <!-- Navigation Links (Mobile Menu Button) -->
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-pink-800 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Navigation Links (Desktop) -->
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="index.html" class="text-pink-600 hover:text-pink-800 font-medium">Home</a></li>
+                <li><a href="index.html#about" class="text-pink-600 hover:text-pink-800 font-medium">About</a></li>
+                <li><a href="#" class="text-pink-800 font-bold border-b-2 border-pink-500">Menu</a></li>
+            </ul>
+        </nav>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden pb-4">
+            <ul class="flex flex-col items-center space-y-4">
+                <li><a href="index.html" class="block text-pink-600 hover:text-pink-800 font-medium">Home</a></li>
+                <li><a href="index.html#about" class="block text-pink-600 hover:text-pink-800 font-medium">About</a></li>
+                <li><a href="#" class="block text-pink-800 font-bold">Menu</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content - Menu -->
+    <main class="py-16">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl font-extrabold text-center text-pink-700 mb-4">Our Menu</h1>
+            <p class="text-xl text-center text-pink-600 mb-12">Handcrafted sweets and delightful treats, made fresh daily.</p>
+
+            <!-- Menu Categories Grid (7 Categories) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                
+                <!-- 1. Crepe -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-pink-500">
+                    <h3 class="text-3xl font-bold text-pink-700 mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🥞</span> Crepe
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Nutella Crepe</span>
+                                <span class="text-pink-600">$6.00</span>
+                            </div>
+                            <p class="text-sm text-pink-500">filled with Nutella with blach and white chocolate topping.</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Nutella with fruits</span>
+                                <span class="text-pink-600">$7.00</span>
+                            </div>
+                            <p class="text-sm text-pink-500">nutella crepe with Strawberry banana slices</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Lotus crepe</span>
+                                <span class="text-pink-600">$7.50</span>
+                            </div>
+                            <p class="text-sm text-pink-500">filled with Lotus cream with blach and white chocolate topping.</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Oreo crepe </span>
+                                <span class="text-pink-600">$7.00</span>
+                            </div>
+                            <p class="text-sm text-pink-500"></p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Crepe Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Crepe Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Crepe Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Crepe Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Crepe Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Crepe Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Crepe Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 2. Cocktail (Non-Alcoholic assumed for cafe) -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-pink-500">
+                    <h3 class="text-3xl font-bold text-pink-700 mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🍹</span> Cocktail
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Sunset Spritzer</span>
+                                <span class="text-pink-600">$6.00</span>
+                            </div>
+                            <p class="text-sm text-pink-500">Raspberry, mint, and sparkling water.</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Cocktail Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Cocktail Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 3. Hot Drinks -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-pink-500">
+                    <h3 class="text-3xl font-bold text-pink-700 mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">☕</span> Hot Drinks
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Caramel Macchiato</span>
+                                <span class="text-pink-600">$4.95</span>
+                            </div>
+                            <p class="text-sm text-pink-500">Espresso, steamed milk, vanilla syrup, and caramel drizzle.</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Hot Drink Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Hot Drink Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 4. Sandwiches -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-pink-500">
+                    <h3 class="text-3xl font-bold text-pink-700 mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🥪</span> Sandwiches
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Grilled Halloumi & Pesto</span>
+                                <span class="text-pink-600">$9.50</span>
+                            </div>
+                            <p class="text-sm text-pink-500">On sourdough bread with fresh tomatoes and rocket.</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Sandwich Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Sandwich Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 5. Juices -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-pink-500">
+                    <h3 class="text-3xl font-bold text-pink-700 mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🍊</span> Juices
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Freshly Squeezed Orange</span>
+                                <span class="text-pink-600">$5.50</span>
+                            </div>
+                            <p class="text-sm text-pink-500">100% pure citrus delight.</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Juice Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Juice Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 6. Plates -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-pink-500">
+                    <h3 class="text-3xl font-bold text-pink-700 mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🍽️</span> Plates
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Breakfast Platter</span>
+                                <span class="text-pink-600">$12.00</span>
+                            </div>
+                            <p class="text-sm text-pink-500">Eggs, toast, jam, and local cheese assortment.</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Plate Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Plate Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 7. Ice Cream -->
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-pink-500">
+                    <h3 class="text-3xl font-bold text-pink-700 mb-4 flex items-center">
+                        <span class="mr-3 text-3xl">🍦</span> Ice Cream
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>Strawberry Cheesecake Scoop</span>
+                                <span class="text-pink-600">$4.00</span>
+                            </div>
+                            <p class="text-sm text-pink-500">Rich, creamy, and topped with graham crumbs.</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Ice Cream Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                        <li class="border-b pb-2 border-pink-100">
+                            <div class="flex justify-between font-semibold">
+                                <span>[Your Ice Cream Item Name]</span>
+                                <span class="text-pink-600">[Price]</span>
+                            </div>
+                            <p class="text-sm text-pink-500">[Short Description]</p>
+                        </li>
+                    </ul>
+                </div>
+                
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-pink-900 text-pink-200 py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Candy Crush. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = mobileMenu.querySelectorAll('a');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close menu when a link is clicked
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
